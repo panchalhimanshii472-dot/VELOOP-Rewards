@@ -5,24 +5,6 @@ import { useAuth } from '../../context/AuthContext';
 import { extractApiError } from '../../services/apiClient';
 import styles from './AuthPage.module.css';
 
-const DEMO_ACCOUNTS = [
-  {
-    email: 'demo@velooprewards.in',
-    label: 'Demo User — Day 2 Ready (120 VEs)',
-    desc: 'Day 1 claimed · Day 2 claimable now',
-  },
-  {
-    email: 'fresh@velooprewards.in',
-    label: 'Fresh User — Day 1 Start (0 VEs)',
-    desc: 'Brand-new cycle starting at Day 1',
-  },
-  {
-    email: 'missed@velooprewards.in',
-    label: 'Missed-Day Demo — Auto Reset',
-    desc: 'Missed Day 3 window · resets to Day 1 on login',
-  },
-];
-
 export default function AuthPage({ initialMode = 'login' }) {
   const [mode, setMode] = useState(initialMode);
   const [name, setName] = useState('');
@@ -64,13 +46,6 @@ export default function AuthPage({ initialMode = 'login' }) {
     } finally {
       setSubmitting(false);
     }
-  };
-
-  const applyDemoCredentials = (demoEmail) => {
-    setMode('login');
-    setEmail(demoEmail);
-    setPassword('VeloopDemo@2026');
-    setError(null);
   };
 
   return (
@@ -173,26 +148,6 @@ export default function AuthPage({ initialMode = 'login' }) {
                 : 'Sign In to Daily Streak'}
           </button>
         </form>
-
-        {mode === 'login' && (
-          <div className={styles.demoBox}>
-            <div className={styles.demoTitle}>Seeded Development Demo Accounts</div>
-            <div className={styles.demoBtns}>
-              {DEMO_ACCOUNTS.map((acct) => (
-                <button
-                  key={acct.email}
-                  type="button"
-                  className={styles.demoBtn}
-                  onClick={() => applyDemoCredentials(acct.email)}
-                  disabled={submitting}
-                >
-                  <strong>{acct.label}</strong>
-                  <span className={styles.demoDesc}>{acct.desc}</span>
-                </button>
-              ))}
-            </div>
-          </div>
-        )}
       </section>
     </main>
   );

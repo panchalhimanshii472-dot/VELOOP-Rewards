@@ -183,11 +183,34 @@ async function changeUserPassword(userId, { currentPassword, newPassword }, clie
   };
 }
 
+async function resetUserPassword({ email, newPassword }, clientMeta = {}) {
+  const user = await User.findOne({ email }).select('+passwordHash');
+  if (!user || !user.isActive) {
+    throw new AppError('No active account found with this email address.', 404, 'ACCOUNT_NOT_FOUND');
+  }
+
+  user.passwordHash = await bcrypt.hash(newPassword, 12);
+  await user.save();
+
+  await logAuditEvent({
+    event: 'PASSWORD_RESET',
+    userId: user._id,
+    clientMeta,
+    reason: 'User reset forgotten password',
+    metadata: { email },
+  });
+
+  return {
+    message: 'Your password has been reset successfully. Please log in with your new password.',
+  };
+}
+
 module.exports = {
   registerUser,
   loginUser,
   getCurrentUserProfile,
   updateUserProfile,
   changeUserPassword,
+  resetUserPassword,
 };
 

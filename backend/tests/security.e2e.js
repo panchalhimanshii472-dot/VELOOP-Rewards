@@ -179,6 +179,20 @@ async function runTests() {
     });
     assert.equal(reLogin.status, 200);
 
+    // 10. Forgot / Reset Password check
+    const resetPw = await request(baseUrl, '/auth/reset-password', {
+      method: 'POST',
+      body: { email: testEmail, newPassword: 'BrandNewPassword@789' },
+    });
+    assert.equal(resetPw.status, 200);
+    assert.equal(resetPw.data.success, true);
+
+    const reLoginAfterReset = await request(baseUrl, '/auth/login', {
+      method: 'POST',
+      body: { email: testEmail, password: 'BrandNewPassword@789' },
+    });
+    assert.equal(reLoginAfterReset.status, 200);
+
     console.log('ALL E2E SECURITY & CONCURRENCY TESTS PASSED!');
   } finally {
     const userToClean = await User.findOne({ email: testEmail }).lean().catch(() => null);

@@ -7,6 +7,7 @@ const router = express.Router();
 
 router.post('/register', authLimiter, authController.register);
 router.post('/login', authLimiter, authController.login);
+router.post('/reset-password', authLimiter, authController.resetPassword);
 router.get('/me', authenticate, authController.me);
 router.patch('/profile', authenticate, authController.updateProfile);
 router.post('/change-password', authenticate, authController.changePassword);

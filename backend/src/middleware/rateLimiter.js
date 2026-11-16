@@ -32,17 +32,20 @@ const apiLimiter = rateLimit({
   skip: (req) => {
     if (req.method === 'OPTIONS') return true;
 
-    // Never throttle localhost in local development
+    // Never throttle during local development
     if (env.nodeEnv !== 'production') {
-      const ip = getClientIp(req);
-      if (ip === '127.0.0.1' || ip === '::1' || ip === '::ffff:127.0.0.1' || ip === 'localhost') {
-        return true;
-      }
+      return true;
     }
 
     const url = req.originalUrl || req.url || '';
     if (url.includes('/health') || req.path === '/health') return true;
-    if (url.includes('/auth/login') || url.includes('/auth/register')) return true;
+    if (
+      url.includes('/auth/login') ||
+      url.includes('/auth/register') ||
+      url.includes('/auth/reset-password')
+    ) {
+      return true;
+    }
     return false;
   },
   handler: (req, res, _next, options) => {

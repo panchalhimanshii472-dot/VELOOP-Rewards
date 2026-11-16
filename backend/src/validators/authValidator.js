@@ -68,10 +68,25 @@ function validateChangePasswordPayload(body = {}) {
   return { currentPassword, newPassword };
 }
 
+function validateResetPasswordPayload(body = {}) {
+  const email = typeof body.email === 'string' ? body.email.trim().toLowerCase() : '';
+  const newPassword = typeof body.newPassword === 'string' ? body.newPassword : '';
+
+  if (!EMAIL_REGEX.test(email)) {
+    throw new AppError('Please provide a valid registered email address.', 400, 'VALIDATION_ERROR');
+  }
+  if (newPassword.length < 6 || newPassword.length > 100) {
+    throw new AppError('New password must be at least 6 characters long.', 400, 'VALIDATION_ERROR');
+  }
+
+  return { email, newPassword };
+}
+
 module.exports = {
   validateRegisterPayload,
   validateLoginPayload,
   validateUpdateProfilePayload,
   validateChangePasswordPayload,
+  validateResetPasswordPayload,
 };
 

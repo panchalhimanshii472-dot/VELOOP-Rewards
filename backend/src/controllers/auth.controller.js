@@ -4,6 +4,7 @@ const {
   validateLoginPayload,
   validateUpdateProfilePayload,
   validateChangePasswordPayload,
+  validateResetPasswordPayload,
 } = require('../validators/authValidator');
 const authService = require('../services/auth.service');
 
@@ -72,11 +73,23 @@ const changePassword = asyncHandler(async (req, res) => {
   });
 });
 
+const resetPassword = asyncHandler(async (req, res) => {
+  const payload = validateResetPasswordPayload(req.body);
+  const data = await authService.resetUserPassword(payload, getClientMeta(req));
+
+  res.status(200).json({
+    success: true,
+    message: data.message,
+    serverTime: new Date().toISOString(),
+  });
+});
+
 module.exports = {
   register,
   login,
   me,
   updateProfile,
   changePassword,
+  resetPassword,
 };
 

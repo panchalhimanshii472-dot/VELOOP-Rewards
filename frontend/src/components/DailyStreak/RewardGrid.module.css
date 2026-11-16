@@ -10,7 +10,7 @@
 .dividerLine {
   flex: 1;
   height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(168, 85, 247, 0.35), transparent);
+  background: linear-gradient(90deg, transparent, rgba(124, 58, 237, 0.25), transparent);
 }
 
 .dividerText {
@@ -23,7 +23,7 @@
 }
 
 .sparkle {
-  color: #c084fc;
+  color: var(--vl-purple);
   font-size: 0.75rem;
 }
 

@@ -1,24 +1,24 @@
 :root {
-  --vl-bg-canvas: #060714;
-  --vl-bg-surface: #111229;
-  --vl-bg-surface-elevated: #171836;
-  --vl-bg-surface-soft: rgba(25, 24, 58, 0.72);
-  --vl-border-subtle: rgba(139, 92, 246, 0.22);
-  --vl-border-purple: rgba(168, 85, 247, 0.42);
-  --vl-border-gold: rgba(245, 158, 11, 0.65);
-  --vl-border-green: rgba(34, 197, 94, 0.48);
+  --vl-bg-canvas: #f8fafc;
+  --vl-bg-surface: #ffffff;
+  --vl-bg-surface-elevated: #f1f5f9;
+  --vl-bg-surface-soft: rgba(241, 245, 249, 0.88);
+  --vl-border-subtle: #e2e8f0;
+  --vl-border-purple: rgba(124, 58, 237, 0.28);
+  --vl-border-gold: rgba(217, 119, 6, 0.4);
+  --vl-border-green: rgba(22, 163, 74, 0.35);
 
-  --vl-text-primary: #f8fafc;
-  --vl-text-secondary: #a5acc8;
-  --vl-text-muted: #767d9c;
+  --vl-text-primary: #0f172a;
+  --vl-text-secondary: #475569;
+  --vl-text-muted: #64748b;
 
-  --vl-purple: #8b5cf6;
-  --vl-purple-bright: #b07cff;
-  --vl-gold: #fbbf24;
-  --vl-gold-deep: #f59e0b;
-  --vl-green: #22c55e;
-  --vl-green-soft: #4ade80;
-  --vl-danger: #f87171;
+  --vl-purple: #7c3aed;
+  --vl-purple-bright: #6d28d9;
+  --vl-gold: #d97706;
+  --vl-gold-deep: #b45309;
+  --vl-green: #16a34a;
+  --vl-green-soft: #22c55e;
+  --vl-danger: #dc2626;
 
   --vl-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --vl-font-display: 'Plus Jakarta Sans', 'Inter', sans-serif;

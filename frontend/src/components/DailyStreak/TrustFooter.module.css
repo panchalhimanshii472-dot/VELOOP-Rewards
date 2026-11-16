@@ -5,16 +5,18 @@
   gap: 0.75rem;
   padding: 0.78rem 0.95rem;
   border-radius: 14px;
-  background: linear-gradient(135deg, rgba(18, 19, 44, 0.94), rgba(12, 13, 30, 0.98));
-  border: 1px solid rgba(139, 92, 246, 0.24);
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
   text-decoration: none;
   color: var(--vl-text-primary);
   margin-bottom: 1.5rem;
-  transition: border-color 0.2s ease, background-color 0.2s ease;
+  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
 }
 
 .footerBar:hover {
-  border-color: rgba(245, 158, 11, 0.5);
+  border-color: var(--vl-purple);
+  background: #faf5ff;
   color: var(--vl-text-primary);
 }
 
@@ -36,7 +38,7 @@
 }
 
 .domainHighlight {
-  color: var(--vl-gold);
+  color: #d97706;
 }
 
 .secondaryLine {
@@ -62,4 +64,3 @@
     font-size: 0.78rem;
   }
 }
-

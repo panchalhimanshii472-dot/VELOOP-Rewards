@@ -1,6 +1,5 @@
-import { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { ChevronLeft, Flame, History, LogOut, Moon, Sun, User, Wallet } from 'lucide-react';
+import { ChevronLeft, Flame, History, LogOut, User, Wallet } from 'lucide-react';
 import { VeloopGemIcon } from '../../assets/RewardArtwork';
 import styles from './StreakHeader.module.css';
 
@@ -12,18 +11,6 @@ export default function StreakHeader({
   userName,
 }) {
   const navigate = useNavigate();
-  const [theme, setTheme] = useState(() => {
-    return localStorage.getItem('veloop_theme') || 'dark';
-  });
-
-  useEffect(() => {
-    document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem('veloop_theme', theme);
-  }, [theme]);
-
-  const toggleTheme = () => {
-    setTheme((prev) => (prev === 'light' ? 'dark' : 'light'));
-  };
 
   const handleBack = () => {
     if (window.history.length > 1 && backTo === null) {
@@ -52,16 +39,6 @@ export default function StreakHeader({
       </div>
 
       <div className={styles.rightGroup}>
-        <button
-          type="button"
-          className={styles.themeToggleBtn}
-          onClick={toggleTheme}
-          aria-label={`Switch to ${theme === 'light' ? 'Dark' : 'Light'} Theme`}
-          title={`Switch to ${theme === 'light' ? 'Dark' : 'Light'} Theme`}
-        >
-          {theme === 'light' ? <Moon size={16} /> : <Sun size={16} />}
-        </button>
-
         <Link to="/history" className={styles.navAction}>
           <History size={15} />
           <span>History</span>
@@ -112,3 +89,4 @@ export default function StreakHeader({
     </header>
   );
 }
+

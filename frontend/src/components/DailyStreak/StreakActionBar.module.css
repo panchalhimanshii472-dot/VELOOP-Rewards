@@ -13,12 +13,12 @@
   gap: 0.5rem;
   padding: 0.48rem 0.92rem;
   border-radius: 999px;
-  background: linear-gradient(135deg, rgba(45, 29, 20, 0.9), rgba(24, 18, 42, 0.92));
+  background: #fffbeb;
   border: 1px solid rgba(245, 158, 11, 0.45);
-  color: var(--vl-text-primary);
+  color: #78350f;
   font-size: 0.86rem;
   font-weight: 700;
-  box-shadow: 0 4px 14px rgba(245, 158, 11, 0.12);
+  box-shadow: 0 2px 8px rgba(245, 158, 11, 0.1);
 }
 
 .streakFlame {
@@ -28,8 +28,8 @@
 
 .keepGoingTag {
   display: none;
-  color: #fcd34d;
-  font-weight: 500;
+  color: #b45309;
+  font-weight: 600;
   font-size: 0.78rem;
   padding-left: 0.45rem;
   border-left: 1px solid rgba(245, 158, 11, 0.35);
@@ -41,23 +41,24 @@
   gap: 0.45rem;
   padding: 0.48rem 0.9rem;
   border-radius: 999px;
-  background: rgba(19, 20, 44, 0.92);
-  border: 1px solid rgba(139, 92, 246, 0.3);
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
   color: var(--vl-text-secondary);
   font-size: 0.82rem;
   font-weight: 600;
   text-decoration: none;
   transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
 }
 
 .calendarBtn:hover {
-  border-color: var(--vl-border-purple);
-  color: var(--vl-text-primary);
-  background: rgba(34, 30, 74, 0.95);
+  border-color: var(--vl-purple);
+  color: var(--vl-purple);
+  background: #ede9fe;
 }
 
 .calendarIcon {
-  color: var(--vl-purple-bright);
+  color: var(--vl-purple);
 }
 
 .rightActions {
@@ -73,9 +74,9 @@
   gap: 0.4rem;
   padding: 0.46rem 0.85rem;
   border-radius: 999px;
-  background: rgba(139, 92, 246, 0.14);
-  border: 1px solid rgba(168, 85, 247, 0.38);
-  color: #e9d5ff;
+  background: #ede9fe;
+  border: 1px solid #c4b5fd;
+  color: #6d28d9;
   font-size: 0.8rem;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
@@ -92,4 +93,3 @@
     padding: 0.54rem 1.08rem;
   }
 }
-

@@ -1,6 +1,6 @@
 .pageWrap {
   min-height: 100vh;
-  background: radial-gradient(circle at 15% 0%, rgba(139, 92, 246, 0.18), transparent 45%),
+  background: radial-gradient(circle at 15% 0%, rgba(124, 58, 237, 0.08), transparent 45%),
     var(--vl-bg-canvas);
 }
 
@@ -13,8 +13,9 @@
 .sectionCard {
   border-radius: 16px;
   padding: 1.1rem;
-  background: linear-gradient(180deg, rgba(20, 21, 47, 0.95), rgba(13, 14, 33, 0.98));
-  border: 1px solid rgba(139, 92, 246, 0.25);
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
   margin-bottom: 1rem;
 }
 
@@ -29,8 +30,8 @@
 .cycleCard {
   border-radius: 12px;
   padding: 0.8rem 0.95rem;
-  background: rgba(11, 12, 28, 0.8);
-  border: 1px solid rgba(139, 92, 246, 0.22);
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -46,28 +47,28 @@
 }
 
 .statusActive {
-  background: rgba(34, 197, 94, 0.16);
-  color: var(--vl-green-soft);
-  border: 1px solid rgba(34, 197, 94, 0.4);
+  background: #dcfce7;
+  color: #16a34a;
+  border: 1px solid #86efac;
 }
 
 .statusCompleted {
-  background: rgba(245, 158, 11, 0.18);
-  color: var(--vl-gold);
-  border: 1px solid rgba(245, 158, 11, 0.45);
+  background: #fef3c7;
+  color: #b45309;
+  border: 1px solid #fde68a;
 }
 
 .statusReset {
-  background: rgba(248, 113, 113, 0.16);
-  color: #fecaca;
-  border: 1px solid rgba(248, 113, 113, 0.4);
+  background: #fee2e2;
+  color: #dc2626;
+  border: 1px solid #fca5a5;
 }
 
 .listItem {
   padding: 0.72rem 0.85rem;
   border-radius: 12px;
-  background: rgba(11, 12, 28, 0.75);
-  border: 1px solid rgba(139, 92, 246, 0.18);
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -88,7 +89,7 @@
 
 .itemReward {
   font-weight: 700;
-  color: var(--vl-gold);
+  color: #d97706;
   font-size: 0.9rem;
 }
 
@@ -97,4 +98,3 @@
   font-size: 0.86rem;
   margin: 0;
 }
-

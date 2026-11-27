@@ -1,7 +1,7 @@
 .authScreen {
   min-height: 100vh;
-  background: radial-gradient(circle at 20% 10%, rgba(124, 58, 237, 0.08), transparent 45%),
-    radial-gradient(circle at 80% 85%, rgba(217, 119, 6, 0.08), transparent 42%),
+  background: radial-gradient(circle at 20% 10%, rgba(139, 92, 246, 0.2), transparent 45%),
+    radial-gradient(circle at 80% 85%, rgba(245, 158, 11, 0.14), transparent 42%),
     var(--vl-bg-canvas);
   display: flex;
   align-items: center;
@@ -14,9 +14,9 @@
   max-width: 440px;
   border-radius: 22px;
   padding: 1.85rem 1.5rem;
-  background: var(--vl-bg-surface);
-  border: 1px solid rgba(124, 58, 237, 0.22);
-  box-shadow: 0 12px 36px rgba(15, 23, 42, 0.08);
+  background: linear-gradient(180deg, rgba(21, 21, 50, 0.96), rgba(12, 13, 30, 0.98));
+  border: 1px solid rgba(168, 85, 247, 0.34);
+  box-shadow: 0 22px 54px rgba(4, 5, 16, 0.72);
 }
 
 .brandTop {
@@ -45,8 +45,8 @@
   gap: 0.45rem;
   padding: 0.3rem;
   border-radius: 12px;
-  background: #f1f5f9;
-  border: 1px solid #e2e8f0;
+  background: rgba(10, 11, 26, 0.85);
+  border: 1px solid rgba(139, 92, 246, 0.2);
   margin-bottom: 1.25rem;
 }
 
@@ -63,9 +63,8 @@
 }
 
 .tabBtnActive {
-  background: #ffffff;
-  color: var(--vl-purple);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.35), rgba(109, 40, 217, 0.45));
+  color: var(--vl-text-primary);
 }
 
 .fieldLabel {
@@ -76,8 +75,8 @@
 }
 
 .darkInput {
-  background-color: #ffffff !important;
-  border: 1px solid #cbd5e1 !important;
+  background-color: rgba(10, 11, 27, 0.9) !important;
+  border: 1px solid rgba(139, 92, 246, 0.28) !important;
   color: var(--vl-text-primary) !important;
   border-radius: 11px !important;
   padding: 0.62rem 0.85rem !important;
@@ -85,8 +84,8 @@
 }
 
 .darkInput:focus {
-  border-color: var(--vl-purple) !important;
-  box-shadow: 0 0 0 0.2rem rgba(124, 58, 237, 0.15) !important;
+  border-color: rgba(245, 158, 11, 0.7) !important;
+  box-shadow: 0 0 0 0.2rem rgba(245, 158, 11, 0.16) !important;
 }
 
 .submitBtn {
@@ -95,13 +94,18 @@
   border-radius: 999px;
   padding: 0.72rem 1rem;
   background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
-  color: #ffffff;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  color: #1c1300;
   font-weight: 800;
   font-size: 0.94rem;
   cursor: pointer;
   margin-top: 0.5rem;
-  box-shadow: 0 4px 14px rgba(245, 158, 11, 0.3);
+  box-shadow: 0 6px 18px rgba(245, 158, 11, 0.28);
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.submitBtn:hover:not(:disabled) {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
 }
 
 .submitBtn:disabled {
@@ -112,9 +116,9 @@
 .errorAlert {
   border-radius: 11px;
   padding: 0.65rem 0.85rem;
-  background: #fef2f2;
-  border: 1px solid #fecaca;
-  color: #b91c1c;
+  background: rgba(248, 113, 113, 0.14);
+  border: 1px solid rgba(248, 113, 113, 0.4);
+  color: #fecaca;
   font-size: 0.82rem;
   margin-bottom: 0.95rem;
 }
@@ -122,9 +126,9 @@
 .successAlert {
   border-radius: 11px;
   padding: 0.65rem 0.85rem;
-  background: #f0fdf4;
-  border: 1px solid #bbf7d0;
-  color: #15803d;
+  background: rgba(34, 197, 94, 0.14);
+  border: 1px solid rgba(34, 197, 94, 0.4);
+  color: #86efac;
   font-size: 0.82rem;
   margin-bottom: 0.95rem;
 }
@@ -139,7 +143,7 @@
 .forgotLink {
   background: none;
   border: none;
-  color: var(--vl-purple);
+  color: var(--vl-purple-bright);
   font-size: 0.78rem;
   font-weight: 600;
   cursor: pointer;
@@ -149,8 +153,7 @@
 }
 
 .forgotLink:hover {
-  opacity: 0.8;
-  color: var(--vl-purple-bright);
+  opacity: 0.85;
 }
 
 .backRow {

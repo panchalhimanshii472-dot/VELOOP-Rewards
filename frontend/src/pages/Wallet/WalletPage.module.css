@@ -1,6 +1,6 @@
 .pageWrap {
   min-height: 100vh;
-  background: radial-gradient(circle at 80% 0%, rgba(124, 58, 237, 0.08), transparent 45%),
+  background: radial-gradient(circle at 80% 0%, rgba(139, 92, 246, 0.18), transparent 45%),
     var(--vl-bg-canvas);
 }
 
@@ -20,9 +20,8 @@
 .summaryCard {
   border-radius: 16px;
   padding: 1.05rem 1.15rem;
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+  background: linear-gradient(135deg, rgba(24, 21, 56, 0.96), rgba(14, 15, 34, 0.98));
+  border: 1px solid rgba(139, 92, 246, 0.3);
 }
 
 .summaryLabel {
@@ -35,16 +34,15 @@
   font-family: var(--vl-font-display);
   font-size: 1.55rem;
   font-weight: 800;
-  color: #d97706;
+  color: var(--vl-gold);
   font-variant-numeric: tabular-nums;
 }
 
 .sectionCard {
   border-radius: 16px;
   padding: 1.1rem;
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+  background: linear-gradient(180deg, rgba(20, 21, 47, 0.95), rgba(13, 14, 33, 0.98));
+  border: 1px solid rgba(139, 92, 246, 0.24);
   margin-bottom: 1rem;
 }
 
@@ -59,8 +57,8 @@
 .rowItem {
   padding: 0.75rem 0.9rem;
   border-radius: 12px;
-  background: #f8fafc;
-  border: 1px solid #e2e8f0;
+  background: rgba(11, 12, 28, 0.8);
+  border: 1px solid rgba(139, 92, 246, 0.18);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -81,18 +79,18 @@
 
 .amountCredit {
   font-weight: 800;
-  color: #16a34a;
+  color: var(--vl-green-soft);
   font-size: 0.92rem;
 }
 
 .voucherCode {
   font-family: monospace;
   font-weight: 700;
-  color: #b45309;
+  color: var(--vl-gold);
   padding: 0.22rem 0.6rem;
   border-radius: 8px;
-  background: #fef3c7;
-  border: 1px solid #fde68a;
+  background: rgba(245, 158, 11, 0.14);
+  border: 1px solid rgba(245, 158, 11, 0.4);
 }
 
 .emptyText {
@@ -106,3 +104,4 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+

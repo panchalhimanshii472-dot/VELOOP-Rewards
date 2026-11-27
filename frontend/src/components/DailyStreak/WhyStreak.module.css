@@ -13,7 +13,7 @@
 .headingLine {
   flex: 1;
   height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(124, 58, 237, 0.25), transparent);
+  background: linear-gradient(90deg, transparent, rgba(168, 85, 247, 0.28), transparent);
 }
 
 .headingText {
@@ -28,7 +28,7 @@
 }
 
 .sparkle {
-  color: var(--vl-gold-deep);
+  color: var(--vl-gold);
   font-size: 0.72rem;
 }
 
@@ -41,9 +41,8 @@
 .benefitCard {
   padding: 0.78rem 0.58rem;
   border-radius: 14px;
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+  background: linear-gradient(180deg, rgba(20, 21, 47, 0.94), rgba(13, 14, 33, 0.98));
+  border: 1px solid rgba(139, 92, 246, 0.22);
   text-align: center;
   display: flex;
   flex-direction: column;
@@ -61,21 +60,21 @@
 }
 
 .tilePurple {
-  background: #ede9fe;
-  border: 1px solid #ddd6fe;
-  color: #7c3aed;
+  background: rgba(139, 92, 246, 0.16);
+  border: 1px solid rgba(139, 92, 246, 0.34);
+  color: #c084fc;
 }
 
 .tileGold {
-  background: #fef3c7;
-  border: 1px solid #fde68a;
-  color: #d97706;
+  background: rgba(245, 158, 11, 0.16);
+  border: 1px solid rgba(245, 158, 11, 0.36);
+  color: #fbbf24;
 }
 
 .tileGreen {
-  background: #dcfce7;
-  border: 1px solid #bbf7d0;
-  color: #16a34a;
+  background: rgba(34, 197, 94, 0.16);
+  border: 1px solid rgba(34, 197, 94, 0.36);
+  color: #4ade80;
 }
 
 .cardTitle {
@@ -116,3 +115,4 @@
     font-size: 0.76rem;
   }
 }
+

@@ -24,3 +24,11 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+
+# Local non-project documents and scratch scripts
+Arduino_Sketches/
+*.pdf
+*.html
+build_pdf.py
+generate_guide.py
+generate_sketches.py

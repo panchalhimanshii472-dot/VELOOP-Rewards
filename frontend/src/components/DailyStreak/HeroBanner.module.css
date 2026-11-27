@@ -2,11 +2,11 @@
   position: relative;
   border-radius: 18px;
   padding: 1.1rem 0.9rem;
-  background: radial-gradient(circle at 18% 20%, rgba(124, 58, 237, 0.12), transparent 45%),
-    radial-gradient(circle at 86% 75%, rgba(217, 119, 6, 0.1), transparent 46%),
-    linear-gradient(135deg, #f5f3ff 0%, #ede9fe 52%, #fdf4ff 100%);
-  border: 1px solid rgba(124, 58, 237, 0.25);
-  box-shadow: 0 4px 20px rgba(124, 58, 237, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  background: radial-gradient(circle at 18% 20%, rgba(139, 92, 246, 0.28), transparent 45%),
+    radial-gradient(circle at 86% 75%, rgba(168, 85, 247, 0.26), transparent 46%),
+    linear-gradient(135deg, #171235 0%, #24174b 52%, #13112d 100%);
+  border: 1px solid rgba(168, 85, 247, 0.34);
+  box-shadow: 0 12px 32px rgba(9, 7, 24, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.08);
   overflow: hidden;
   margin-bottom: 0.9rem;
 }
@@ -44,7 +44,7 @@
 
 .heroTitleHighlight {
   display: block;
-  color: var(--vl-gold-deep);
+  color: var(--vl-gold);
   margin-top: 0.1rem;
 }
 
@@ -57,8 +57,8 @@
 }
 
 .subtitleAccent {
-  color: #7c3aed;
-  font-weight: 700;
+  color: #c084fc;
+  font-weight: 600;
 }
 
 @media (max-width: 390px) {
@@ -112,3 +112,4 @@
     font-size: 1.95rem;
   }
 }
+
